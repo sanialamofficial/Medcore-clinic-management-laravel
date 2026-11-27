@@ -1,0 +1,6 @@
+.env
+/vendor
+/node_modules
+/public/build
+database/database.sqlite
+storage/framework/clinic_initialized.lock
