@@ -124,4 +124,14 @@ The script automatically creates `.env` and `database/database.sqlite`, installs
 ---
 
 ## Screenshots
-*(Drag and drop 4–5 screenshots from the live preview here when editing on GitHub: Interactive Home Page, Super Admin Dashboard, Doctor Prescription & Earnings, Accountant Billing, and Lab Dynamic Report Upload.)*
+<img width="1912" height="757" alt="image" src="https://github.com/user-attachments/assets/9157058e-7fa3-4955-8ca5-a747194183d9" />
+<img width="1918" height="775" alt="image" src="https://github.com/user-attachments/assets/59fddab0-d5a7-428b-a5ce-7d8503b43d4c" />
+<img width="1918" height="744" alt="image" src="https://github.com/user-attachments/assets/9f6c340a-597b-42c9-9b7e-81736e7a959a" />
+<img width="1918" height="744" alt="image" src="https://github.com/user-attachments/assets/c2a74a05-c3fc-455c-b851-55a633e82f9d" />
+<img width="1918" height="745" alt="image" src="https://github.com/user-attachments/assets/a4517b55-d3ba-4f5b-8a6b-e02689711bcd" />
+<img width="1918" height="741" alt="image" src="https://github.com/user-attachments/assets/ef7c3af7-23a0-4dca-847d-170e540388fa" />
+<img width="1918" height="739" alt="image" src="https://github.com/user-attachments/assets/63ba3cdf-f076-46d0-9917-a18b462df3a6" />
+<img width="1918" height="742" alt="image" src="https://github.com/user-attachments/assets/7cde8e0e-0029-4632-bb5a-c75d1ebdf89a" />
+<img width="1918" height="733" alt="image" src="https://github.com/user-attachments/assets/cb94a6e1-efa5-4e09-a0aa-a182e7732c3f" />
+
+
