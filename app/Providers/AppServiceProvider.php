@@ -6,6 +6,7 @@ namespace App\Providers;
 
 use Illuminate\Support\Facades\Artisan;
 use Illuminate\Support\Facades\Schema;
+use Illuminate\Support\Facades\URL;
 use Illuminate\Support\ServiceProvider;
 use Throwable;
 
@@ -18,14 +19,22 @@ class AppServiceProvider extends ServiceProvider
 
     public function boot(): void
     {
-        // Automatically create all PostgreSQL tables and seed demo rows on first localhost run
+        if ($this->app->environment('production')) {
+            URL::forceScheme('https');
+        }
+
         if ($this->app->runningInConsole()) {
             return;
         }
-        $lockFile = storage_path('framework/clinic_initialized.lock');
+
+        $lockFile = env('VERCEL')
+            ? '/tmp/clinic_initialized.lock'
+            : storage_path('framework/clinic_initialized.lock');
+
         if (file_exists($lockFile)) {
             return;
         }
+
         try {
             if (!Schema::hasTable('users')) {
                 Artisan::call('migrate', ['--force' => true]);
